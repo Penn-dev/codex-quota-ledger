@@ -1,5 +1,7 @@
 # Codex Quota Ledger
 
+**Archived on 29 December 2026.** Development and maintenance are paused. The last public release is [v0.1.1](https://github.com/Penn-dev/codex-quota-ledger/releases/tag/v0.1.1). The instructions below describe that release. Compatibility with newer Codex versions has not been verified.
+
 A local, private ledger for understanding Codex subscription usage—not just the
 current percentage, but reset boundaries, historical capacity, and gaps between
 official observations and local work.

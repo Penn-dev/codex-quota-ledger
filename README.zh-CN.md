@@ -1,5 +1,7 @@
 # Codex Quota Ledger
 
+**已归档 · 2026 年 12 月 29 日**　项目暂停开发和维护。最后公开发布的版本为 [v0.1.1](https://github.com/Penn-dev/codex-quota-ledger/releases/tag/v0.1.1)。以下说明适用于该版本，与新版 Codex 的兼容性未经验证。
+
 一个本地、隐私优先的 Codex 额度账本。它不只显示当前百分比，还记录重置边界、
 历史容量，以及官方观测与本地工作量之间的缺口。
 
